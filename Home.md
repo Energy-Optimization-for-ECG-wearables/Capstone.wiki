@@ -1,6 +1,6 @@
 **Project Title:** Machine Learning-Based ECG Data Processing for Heart Equipment Efficiency
 
-![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/a7ccd6ff-a045-4c3c-866a-b9d8a95f2298)
+<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVMg91aNI=/?moveToViewport=-269,-523,1957,973&embedId=293138779525" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
 
 **Introduction:**
 
