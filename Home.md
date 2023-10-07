@@ -1,5 +1,7 @@
 **Project Title:** Machine Learning-Based ECG Data Processing for Heart Equipment Efficiency
 
+![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/a7ccd6ff-a045-4c3c-866a-b9d8a95f2298)
+
 **Introduction:**
 
 Cardiovascular diseases (CVD) represent a significant global health challenge, contributing to a substantial portion of worldwide mortality [1]. In response to this pressing issue, our project aims to harness the power of machine learning for enhancing the efficiency of heart equipment. This report outlines the scope, objectives, and the proposed workflow for our project.
