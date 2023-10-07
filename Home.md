@@ -1,6 +1,6 @@
 **Project Title:** Machine Learning-Based ECG Data Processing for Heart Equipment Efficiency
 
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVMg91aNI=/?moveToViewport=-269,-523,1957,973&embedId=293138779525" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+https://miro.com/app/board/uXjVMg91aNI=/?share_link_id=525940594520
 
 **Introduction:**
 
