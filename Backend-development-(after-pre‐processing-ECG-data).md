@@ -37,6 +37,7 @@ is a serialization library over serial port that provides Python bindings for th
 ## Reference links
 - [Desktop library for Bluetooth low energy development](https://github.com/NordicSemiconductor/pc-ble-driver/tree/master#hardware-setup)
 - [Nordic Semiconductor Github](https://github.com/NordicSemiconductor)
+- https://infocenter.nordicsemi.com/index.jsp?topic=%2Fstruct_nrftools%2Fstruct%2Fnrftools_nrfconnect.html
 
 ### [API Docs](https://github.com/NordicSemiconductor/pc-ble-driver-js#api-docs)
 - https://nordicsemiconductor.github.io/pc-ble-driver-js/
