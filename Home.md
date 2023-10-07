@@ -43,25 +43,25 @@ For more detailed information and updates on our project, please refer to the Gi
 
 **References:**
 
-[1] “World Health Statistics 2013,” World Health Organisation.
+* [1] “World Health Statistics 2013,” World Health Organisation.
 
-[2] C. J. Deepu, X. Zhang, C. H. Heng, and Y. Lian, “An ECG-on-chip with QRS detection & lossless compression for low power wireless sensors,” An ECG-on-chip with QRS detection & Lossless Compression for Low Power Wireless Sensors, https://scholarbank.nus.edu.sg/handle/10635/130537 (accessed Sep. 30, 2023). 
-(Deepu et al., 2016)
+* [2] C. J. Deepu, X. Zhang, C. H. Heng, and Y. Lian, “An ECG-on-chip with QRS detection & lossless compression for low power wireless sensors,” An ECG-on-chip with QRS detection & Lossless Compression for Low Power Wireless Sensors, https://scholarbank.nus.edu.sg/handle/10635/130537 (accessed Sep. 30, 2023). 
+* (Deepu et al., 2016)
 
-[3] C. J. Deepu and Y. Lian, A low complexity lossless compression scheme for wearable ECG sensors, https://ieeexplore.ieee.org/abstract/document/7251912/ (accessed Sep. 29, 2023). 
-(Deepu & Lian, 2015)
+* [3] C. J. Deepu and Y. Lian, A low complexity lossless compression scheme for wearable ECG sensors, https://ieeexplore.ieee.org/abstract/document/7251912/ (accessed Sep. 29, 2023). 
+* (Deepu & Lian, 2015)
 
-[4] C. J. Deepu, X. Y. Xu, X. D. Zou, and Y. Lian, “An ECG-on-chip for wearable cardiac monitoring devices - arxiv.org,” An ECG-on-chip for wearable cardiac monitoring devices, https://arxiv.org/pdf/1409.8020 (accessed Sep. 29, 2023). 
-(Deepu et al., 2010)
+* [4] C. J. Deepu, X. Y. Xu, X. D. Zou, and Y. Lian, “An ECG-on-chip for wearable cardiac monitoring devices - arxiv.org,” An ECG-on-chip for wearable cardiac monitoring devices, https://arxiv.org/pdf/1409.8020 (accessed Sep. 29, 2023). 
+* (Deepu et al., 2010)
 
-[5] D. John and Y. Lian, A joint QRS detection and data compression scheme for wearable sensors, https://ieeexplore.ieee.org/document/6863633 (accessed Sep. 27, 2023). 
-(John & Lian, 2015)
+* [5] D. John and Y. Lian, A joint QRS detection and data compression scheme for wearable sensors, https://ieeexplore.ieee.org/document/6863633 (accessed Sep. 27, 2023). 
+* (John & Lian, 2015)
 
-[6] Y. Zou et al., “An energy-efficient design for ECG recording and R-peak detection based ...,” An Energy-Efficient Design for ECG Recording and R-Peak Detection Based on Wavelet Transform, https://ieeexplore-ieee-org.libproxy1.nus.edu.sg/document/6949637/ (accessed Sep. 27, 2023). 
-(Zou et al., 2015)
+* [6] Y. Zou et al., “An energy-efficient design for ECG recording and R-peak detection based ...,” An Energy-Efficient Design for ECG Recording and R-Peak Detection Based on Wavelet Transform, https://ieeexplore-ieee-org.libproxy1.nus.edu.sg/document/6949637/ (accessed Sep. 27, 2023). 
+* (Zou et al., 2015)
 
-[7] J. Li et al., “Low power optimisations for IOT wearable sensors based on evaluation of nine QRS detection algorithms,” Low Power Optimisations for IoT Wearable Sensors Based on Evaluation of Nine QRS Detection Algorithms, https://scholar.archive.org/work/iuygairgyfbg5goqukylmav3y4 (accessed Sep. 27, 2023). 
-(Li et al., 1970)
+* [7] J. Li et al., “Low power optimisations for IOT wearable sensors based on evaluation of nine QRS detection algorithms,” Low Power Optimisations for IoT Wearable Sensors Based on Evaluation of Nine QRS Detection Algorithms, https://scholar.archive.org/work/iuygairgyfbg5goqukylmav3y4 (accessed Sep. 27, 2023). 
+* (Li et al., 1970)
 
-[8] A. JOHN, R. C. Panicker, B. CARDIFF1, Y. LIAN3, and D. JOHN, “Binary classifiers for data integrity detection in wearable IOT edge ...,” Binary Classifiers for Data Integrity Detection in Wearable IoT Edge Devices, https://www.semanticscholar.org/paper/Binary-Classifiers-for-Data-Integrity-Detection-in-John-Panicker/342b4642113ac8476758aa55b4cc04850b372cda (accessed Sep. 26, 2023). 
-(JOHN et al., 2020)
+* [8] A. JOHN, R. C. Panicker, B. CARDIFF1, Y. LIAN3, and D. JOHN, “Binary classifiers for data integrity detection in wearable IOT edge ...,” Binary Classifiers for Data Integrity Detection in Wearable IoT Edge Devices, https://www.semanticscholar.org/paper/Binary-Classifiers-for-Data-Integrity-Detection-in-John-Panicker/342b4642113ac8476758aa55b4cc04850b372cda (accessed Sep. 26, 2023). 
+* (JOHN et al., 2020)
