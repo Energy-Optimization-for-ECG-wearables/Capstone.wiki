@@ -3,6 +3,11 @@
 
 Where the 'Application chip' is just generic hardware (i.e. a Windows, Linux or macOS device), although it could also be an Arduino or Raspberry Pi for example.
 
+## [Getting started](https://github.com/NordicSemiconductor/pc-ble-driver-js#getting-started)
+- The [examples](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/examples) and [integration tests](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/test) may be used as a starting point for development with pc-ble-driver-js. Examples include a [heart rate monitor](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/examples/heart_rate_monitor.js) (BLE peripheral) and [heart rate collector](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/examples/heart_rate_collector.js) (BLE master) and show the basic structure of an application built on pc-ble-driver-js. To run the heart rate monitor example, verify your nRF5 connectivity chip is set-up and connected to your PC and run:
+
+$ node examples/heart_rate_monitor.js <PORT> <SD_API_VERSION>
+To get more information about the command options you can run the command without any arguments.
 
 # Programming language bindings
 - [pc-ble-driver-py Python bindings](https://github.com/NordicSemiconductor/pc-ble-driver-py) 
