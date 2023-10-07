@@ -15,13 +15,11 @@ Our project encompasses the following key aspects:
 
 1. **Real-Power Efficiency:** Our primary objective is to optimize the power efficiency of heart equipment, particularly focusing on ECG monitoring devices.
 
-2. **Hardware Acceleration:** The project considers the relevance of hardware acceleration techniques to enhance the performance of ECG data processing.
+2. **Software Acceleration:** The project considers the relevance of software acceleration techniques to enhance the performance of ECG data processing.
 
-3. **Microcontroller vs. FPGA Comparison:** We will perform a comparative analysis between implementing our solution on a microcontroller and an FPGA. If the differences are not significant, we will proceed with the microcontroller implementation.
+3. **Filtering vs. Non-Filtering Data:** We will investigate the impact of data filtering on our system. While the goal is not to draw definitive conclusions, this analysis will shed light on the computational intensity associated with unfiltered data.
 
-4. **Filtering vs. Non-Filtering Data:** We will investigate the impact of data filtering on our system. While the goal is not to draw definitive conclusions, this analysis will shed light on the computational intensity associated with unfiltered data.
-
-5. **NRF 53 Series Hardware:** We will utilize NRF 53 series hardware, including the Power Profiler Kit, to measure power consumption and optimize power efficiency.
+4. **NRF 53 Series Hardware:** We will utilize NRF 53 series hardware, including the Power Profiler Kit, to measure power consumption and optimize power efficiency.
 
 **Proposed Workflow:**
 
