@@ -11,5 +11,9 @@ We need more libraries support for the particular platform in which we are going
 ### Software Support
 - Is there software support for the respective platform, Android iOS Flutter React Native
 
+## Discussion on NiceGUI, Reflex
+- https://www.reddit.com/r/Python/comments/16p4rgd/tkinter_gradio_and_dearpygui/
+- https://www.reddit.com/r/Python/comments/16t8r3p/can_we_create_production_ready_applications_with/
+
 ### References
 - [nRF Connect for Desktop](https://nordicsemiconductor.github.io/pc-nrfconnect-docs/)
