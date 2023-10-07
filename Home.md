@@ -1,5 +1,8 @@
 **Project Title:** Machine Learning-Based ECG Data Processing for Heart Equipment Efficiency
 
+![CAPSTONE FLOW CHART (1)](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/6b9cf299-6d9a-40f0-a05c-f18a4a43b370)
+![CAPSTONE FLOW CHART (2)](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/041b55f5-ce05-4f08-b6f2-90edd693afe1)
+
 https://miro.com/app/board/uXjVMg91aNI=/?share_link_id=525940594520
 
 **Introduction:**
