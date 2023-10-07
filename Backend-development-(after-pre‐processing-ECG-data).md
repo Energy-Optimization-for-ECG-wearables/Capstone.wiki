@@ -3,10 +3,27 @@
 
 Where the 'Application chip' is just generic hardware (i.e. a Windows, Linux or macOS device), although it could also be an Arduino or Raspberry Pi for example.
 
+## NodeJS
+- All functionality of pc-ble-driver-js is exposed through its [api](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/api). Other directories in pc-ble-driver-js/ are for building, binding to C/C++, and testing, and a developer building an application on top of pc-ble-driver-js need not concern themselves with these details.
+
+- [Adapter](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/api/adapter.js) is the core component of pc-ble-driver-js's api. An Adapter sends serialized commands to the nRF5 connectivity chip, which in-turn executes the corresponding SoftDevice functionality. Any events the nRF5 connectivity chip receives from the SoftDevice are serialized and forwarded to the Adapter, which parses and handles these events.
+
+An `Adapter`:
+
+* Sends commands to the nRF5 connectivity chip
+* Parses and handles events from the nRF5 connectivity chip
+* Stores and organizes BLE related state
+* Logs info with the specified verbosity
+
+An Adapter does all this with a 'convention over configuration' approach, and this leads to a high-level api exposed to the developer. SoftDevice functionality is exposed by Adapter through a set of methods that often have default or optional parameters. Events are parsed and errors are checked for/handled by Adapter before being emitted for the application's use. BLE related state is maintained by Adapter and provided to the application through a simplified interface. This makes life easy for the developer, but in the (hopefully rare) case where finer control of the SoftDevice is required, this approach may be limiting. In this case the developer may need to create an issue, modify or extend api/, or if it makes sense, move to using [pc-ble-driver](https://github.com/NordicSemiconductor/pc-ble-driver) directly in a C/C++ environment.
+
+Follow the [examples](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/examples) and [integration tests](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/test) for high-level best-practice use of pc-ble-driver-js.
+
 ## [Getting started](https://github.com/NordicSemiconductor/pc-ble-driver-js#getting-started)
 - The [examples](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/examples) and [integration tests](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/test) may be used as a starting point for development with pc-ble-driver-js. Examples include a [heart rate monitor](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/examples/heart_rate_monitor.js) (BLE peripheral) and [heart rate collector](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/examples/heart_rate_collector.js) (BLE master) and show the basic structure of an application built on pc-ble-driver-js. To run the heart rate monitor example, verify your nRF5 connectivity chip is set-up and connected to your PC and run:
 
-$ node examples/heart_rate_monitor.js <PORT> <SD_API_VERSION>
+`$ node examples/heart_rate_monitor.js <PORT> <SD_API_VERSION>`
+
 To get more information about the command options you can run the command without any arguments.
 
 # Programming language bindings
@@ -20,6 +37,10 @@ is a serialization library over serial port that provides Python bindings for th
 ## Reference links
 - [Desktop library for Bluetooth low energy development](https://github.com/NordicSemiconductor/pc-ble-driver/tree/master#hardware-setup)
 - [Nordic Semiconductor Github](https://github.com/NordicSemiconductor)
+
+### [API Docs](https://github.com/NordicSemiconductor/pc-ble-driver-js#api-docs)
+- https://nordicsemiconductor.github.io/pc-ble-driver-js/
+- 
 
 ### Examples
 - https://github.com/NordicSemiconductor/pc-ble-driver/blob/master/examples/heart_rate_collector/main.c
