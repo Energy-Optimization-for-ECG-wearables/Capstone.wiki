@@ -38,6 +38,10 @@
 </body>
 </html>
 
+#### Power Consumption between nRF5 SDK vs nRF Connect SDK
+* nRF5 SDK power draw is 189.57 uA and nRF5 Connect SDK power draw is 186uA after adding CONFIG_SERIAL=n to the prj.conf file  
+- https://devzone.nordicsemi.com/f/nordic-q-a/94293/high-current-draw-beacon-example---nrf52840---on-nrf-connect-sdk-vs-nrf5-sdk
+
 - https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/nrf-connect-sdk-and-nrf5-sdk-statement
 
 
