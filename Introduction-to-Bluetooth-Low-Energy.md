@@ -5,6 +5,35 @@
 
 * nRF5 Connect SDK: nRF Connect SDK is distributed with a scalable RTOS and supports the nRF91, nRF53, and nRF52 Series. It integrates the Zephyr Real-Time Operating System (RTOS) and a wide range of applications, samples, application and networking protocols, libraries, the MCUBoot – bootloader, hardware drivers, and more. _Active mode_
 
+<html>
+<body>
+<!--StartFragment-->
+
+Feature | nRF5 SDK | nRF Connect SDK
+-- | -- | --
+First release date | 2012 | 2018
+State | Maintenance only | Active
+Official documentation | Link | Link
+Latest Bluetooth LE version supported | 5 | Latest
+Zigbee support | Separate SDK | Yes
+Thread support | Separate SDK | Yes
+Bluetooth mesh support | Separate SDK | Yes
+HomeKit integration | Separate SDK | Yes
+Matter support | No | Yes
+Find My Network integration | No | Yes
+ANT support | Yes | Yes (on the nRF5340)
+2.4 GHz proprietary support | Yes | Yes
+LTE-M/NB-IoT support | No | Yes
+Native RTOS support | No | Yes
+nRF91 Series support | No | Yes
+nRF53 Series support | No | Yes
+nRF52 Series support | Yes | Yes
+nRF51 Series support | Yes* | Partial
+
+<!--EndFragment-->
+</body>
+</html>
+
 - https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/nrf-connect-sdk-and-nrf5-sdk-statement
 
 
@@ -13,3 +42,113 @@
 
 ### References
 - https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
