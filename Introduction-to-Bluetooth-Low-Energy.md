@@ -9,26 +9,30 @@
 <body>
 <!--StartFragment-->
 
-Feature | nRF5 SDK | nRF Connect SDK
--- | -- | --
-First release date | 2012 | 2018
-State | Maintenance only | Active
-Official documentation | Link | Link
-Latest Bluetooth LE version supported | 5 | Latest
-Zigbee support | Separate SDK | Yes
-Thread support | Separate SDK | Yes
-Bluetooth mesh support | Separate SDK | Yes
-HomeKit integration | Separate SDK | Yes
-Matter support | No | Yes
-Find My Network integration | No | Yes
-ANT support | Yes | Yes (on the nRF5340)
-2.4 GHz proprietary support | Yes | Yes
-LTE-M/NB-IoT support | No | Yes
-Native RTOS support | No | Yes
-nRF91 Series support | No | Yes
-nRF53 Series support | No | Yes
-nRF52 Series support | Yes | Yes
-nRF51 Series support | Yes* | Partial
+| Feature                               | nRF5 SDK         | nRF Connect SDK                                                      |
+| ------------------------------------- | ---------------- | -------------------------------------------------------------------- |
+| First release date                    | 2012             | 2018                                                                 |
+| State                                 | Maintenance only | Active                                                               |
+| Official documentation                | Link             | Link                                                                 |
+| Latest Bluetooth LE version supported | 5                | Latest                                                               |
+| Zigbee support                        | Separate SDK     | Yes                                                                  |
+| Thread support                        | Separate SDK     | Yes                                                                  |
+| Bluetooth mesh support                | Separate SDK     | Yes                                                                  |
+| HomeKit integration                   | Separate SDK     | Yes                                                                  |
+| Matter support                        | No               | Yes                                                                  |
+| Find My Network integration           | No               | Yes                                                                  |
+| ANT support                           | Yes              | Yes (on the nRF5340)                                                 |
+| 2.4 GHz proprietary support           | Yes              | Yes                                                                  |
+| LTE-M/NB-IoT support                  | No               | Yes                                                                  |
+| Native RTOS support                   | No               | Yes                                                                  |
+| nRF91 Series support                  | No               | Yes                                                                  |
+| nRF53 Series support                  | No               | Yes                                                                  |
+| nRF52 Series support                  | Yes              | Yes                                                                  |
+| nRF51 Series support                  | Yes*             | Partial                                                              |
+| Bluetooth LE stack options            | SoftDevice       | SoftDevice controller + Zephyr hostORZephyr controller + Zephyr host |
+| --                                    | --               | --                                                                   |
+| Distribution model                    | Zip file         | GitHub                                                               |
+| Native version control/collaboration  | No               | Yes                                                                  |
 
 <!--EndFragment-->
 </body>
@@ -152,3 +156,24 @@ nRF51 Series support | Yes* | Partial
 
 
 
+Bluetooth LE stack options
+
+SoftDevice
+
+SoftDevice controller + Zephyr host
+
+OR
+
+Zephyr controller + Zephyr host
+
+Distribution model
+
+[Zip file](https://www.nordicsemi.com/Products/Development-software/nRF5-SDK/Download#infotabs)
+
+[GitHub](https://github.com/nrfconnect)
+
+Native version control/collaboration
+
+No
+
+Yes
