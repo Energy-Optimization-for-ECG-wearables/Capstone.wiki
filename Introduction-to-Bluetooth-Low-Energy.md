@@ -1,5 +1,6 @@
 ## Introduction to Bluetooth Low Energy
 
+## Difference between nRF5 SDK vs 
 
 ## nRF Connect mobile app (automation)
 - https://github.com/NordicSemiconductor/Android-nRF-Connect/blob/main/documentation/Macros/README.md
