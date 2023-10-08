@@ -43,6 +43,9 @@
 - https://devzone.nordicsemi.com/f/nordic-q-a/94293/high-current-draw-beacon-example---nrf52840---on-nrf-connect-sdk-vs-nrf5-sdk
 - https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/nrf-connect-sdk-and-nrf5-sdk-statement
 
+## Examples of using BLE on nRF5
+- https://www.ubiqueiot.com/posts/zephyr-ble
+
 ## nRF5 VSCode
 - https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/nrf-connect-for-visual-studio-code-preview
 
@@ -53,8 +56,6 @@
 1. Why did you choose Zephyr instead of Free RTOS? Nordic Semiconductor chose to base its SDK on the Zephyr RTOS due to its rich ecosystem, high configurability, and modularity. These offer developers the flexibility to build size-optimized software for memory-constrained devices as well as powerful and complex software for more advanced devices and applications.
 
 When comparing Zephyr with other RTOSs, Zephyr is  “batteries included”. It’s a full-blown RTOS (more than just a kernel) with all the pieces needed to build an embedded application for the present and the future. This includes features like middleware, file systems, Crypto and security libraries, device management with FW update support, Internet protocol stacks, and wireless communication stacks. Having all pieces delivered through one platform reduces development time as all pieces are tested together.
-
-
 
 ## References
 - https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt
