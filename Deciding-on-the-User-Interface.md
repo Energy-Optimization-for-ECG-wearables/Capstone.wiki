@@ -7,7 +7,6 @@ We need more libraries support for the particular platform in which we are going
 
 3. What is the platform we are aiming for (Desktop, Mobile application or Web)?
 
-
 ### Software Support
 - Is there software support for the respective platform, Android iOS Flutter React Native
 
