@@ -1,5 +1,12 @@
 ## Introduction to Bluetooth Low Energy
 
+## To use Zephyr or not?
+- This reddit comment makes it explicit that nRF53 uses Zephyr, https://www.reddit.com/r/embedded/comments/q1vjz5/to_zephyr_or_not_to_zephyr_ble_development_on/
+> I think it depends also on your long term goals. Like you mentioned, all future advancements for Nordic are going to be in Zephyr-land. If you ever want to use the nRF53 or nRF9160, you'll need to use Zephyr. As others have mentioned, I think Zephyr is a little more complicated to get up and running, and to wrap your head around the architecture, device tree, Kconfig, west, etc. But once you have it running, I find it much easier to use BLE with the Zephyr BLE stack vs the Nordic SoftDevices. If you plan to stick with this chipset or similar moving into the future, I think it's worth the effort to learn Zephyr now. If this is a one-off and you just need to quickly do something now, you can stick with the NRF SDK. 
+
+> One other thing to note is that the nRF Connect SDK (Zephyr for Nordic) does not always implement all the chip features the same way as they do with the older SDK. For example, if you want the lowest power consumption for monitoring a GPIO, you'll need to use the older NRFX GPIOTE driver instead of Zephyr, because the implementation in Zephyr is incomplete and consumes more power.
+
+
 ## Difference between nRF5 SDK vs nRF5 Connect SDK
 * nRF5 SDK: It is worth noting that the nRF5 SDK is natively a “bare-metal” SDK which does not depend on an RTOS, however, the SDK also provides porting examples for some real-time operating system (RTOS) variants like FreeRTOS. The Bluetooth LE stack used by the nRF5 SDK is called SoftDevice. It is a full stack including both host and controller layers in one binary file. There are several variants of SoftDevices containing different feature sets. SoftDevices are regarded as the most stable and the most popular Bluetooth LE stacks in the market as they provide cutting-edge performance and outstanding interoperability. _Maintenance mode_
 
