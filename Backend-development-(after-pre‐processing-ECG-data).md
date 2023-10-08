@@ -41,7 +41,8 @@ is a serialization library over serial port that provides Python bindings for th
 
 ### [API Docs](https://github.com/NordicSemiconductor/pc-ble-driver-js#api-docs)
 - https://nordicsemiconductor.github.io/pc-ble-driver-js/
-- 
+
+Note: The development environment will be using WSL.
 
 ### Examples
 - https://github.com/NordicSemiconductor/pc-ble-driver/blob/master/examples/heart_rate_collector/main.c
