@@ -1,6 +1,6 @@
 ## Introduction to Bluetooth Low Energy
 
-## To use Zephyr or not?
+## To Zephyr or not to Zephyr? BLE development on nrf52? 
 - This reddit comment makes it explicit that nRF53 uses Zephyr, https://www.reddit.com/r/embedded/comments/q1vjz5/to_zephyr_or_not_to_zephyr_ble_development_on/
 > I think it depends also on your long term goals. Like you mentioned, all future advancements for Nordic are going to be in Zephyr-land. If you ever want to use the nRF53 or nRF9160, you'll need to use Zephyr. As others have mentioned, I think Zephyr is a little more complicated to get up and running, and to wrap your head around the architecture, device tree, Kconfig, west, etc. But once you have it running, I find it much easier to use BLE with the Zephyr BLE stack vs the Nordic SoftDevices. If you plan to stick with this chipset or similar moving into the future, I think it's worth the effort to learn Zephyr now. If this is a one-off and you just need to quickly do something now, you can stick with the NRF SDK. 
 
