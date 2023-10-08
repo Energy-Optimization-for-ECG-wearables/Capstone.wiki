@@ -9,18 +9,19 @@ We need more libraries support for the particular platform in which we are going
 
 4. Is there software support for the respective platform, Android iOS Flutter React Native
 
-| **Mobile application** | Description                               | BLE library                                                                                   | Conclusion                                                                         |
-| ---------------------- | ----------------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Android                | Kotlin or Java (used for Azure functions) | Native BLE or [Kotlin-BLE-Library](https://github.com/NordicSemiconductor/Kotlin-BLE-Library) | While this is a good option, I don't have much confidence in using Android app dev |
-| iOS                    | Uses Swift but incompatible with Azure    | Native or [IOS-BLE-Library](https://github.com/NordicSemiconductor/IOS-BLE-Library)           | Rejected due to incompatibility with Azure Cloud side                              |
-| Kivy (Python)          | Uses Python, compatible with Azure        | Native or [IOS-BLE-Library](https://github.com/NordicSemiconductor/IOS-BLE-Library)           | Rejected due to incompatibility with Azure Cloud side                              |
+| **Mobile application** | Description                                            | BLE library                                                                                   | Conclusion                                                                         |
+| ---------------------- | ------------------------------------------------------ | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Android                | Kotlin or Java (only Java is used for Azure functions) | Native BLE or [Kotlin-BLE-Library](https://github.com/NordicSemiconductor/Kotlin-BLE-Library) | While this is a good option, I don't have much confidence in using Android app dev |
+| iOS                    | Uses Swift but incompatible with Azure                 | Native or [IOS-BLE-Library](https://github.com/NordicSemiconductor/IOS-BLE-Library)           | Rejected due to incompatibility with Azure Cloud side                              |
+| Kivy (Python)          | Uses Python, compatible with Azure                     | [Android-BLE-Library](https://github.com/NordicSemiconductor/Android-BLE-Library)             | This seems like a plausible option but I do have to try out!                       |
 
-| **Desktop application** | Description | BLE Library |
-| ----------------------- | ----------- | ----------- |
-| NiceGUI (Python)        | Title       | Title       |
-| Reflex (Python)         | Text        | Text        |
-| Dash (Python)           | Text        | Text        |
-| Electron (Typescript)   | Text        | Text        |
+| **Desktop application** | Description                        | BLE Library        |
+| ----------------------- | ---------------------------------- | ------------------ |
+| NiceGUI (Python)        | ⚠️ need to try                      | *need to research* |
+| Reflex (Python)         | ⚠️ need to try                      | *need to research* |
+| Dash (Python)           | ⚠️ need to try                      | *need to research* |
+| Electron (Typescript)   | ⚠️ need to try                      | *need to research* |
+| Kivy (Python)           | Uses Python, compatible with Azure |                    |
 
 ## Discussion on NiceGUI, Reflex
 - https://www.reddit.com/r/Python/comments/16p4rgd/tkinter_gradio_and_dearpygui/
