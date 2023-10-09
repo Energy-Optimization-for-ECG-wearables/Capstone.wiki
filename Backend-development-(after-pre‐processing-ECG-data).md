@@ -4,8 +4,27 @@ The ECG machine processes the signals picked up from the skin by electrodes and 
 * electrical activity towards a lead causes an upward deflection
 * electrical activity away from a lead causes a downward deflection
 * depolarization and repolarization deflections occur in opposite directions
-The basic pattern of this electrical activity was first discovered over a hundred years ago. It comprises three waves, which have been named P, QRS (a wave complex), and T
-2. https://www.ncbi.nlm.nih.gov/books/NBK536878/
+The basic pattern of this electrical activity was first discovered over a hundred years ago. It comprises three waves, which have been named P, QRS (a wave complex), and T.
+
+![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/f2ec354f-7e91-477f-bc4f-42c3f52008b2)
+
+The basic pattern of electrical activity across the heart.
+
+**P wave**:
+The P wave is a small deflection wave that represents atrial depolarization.
+
+**PR interval**:
+The PR interval is the time between the first deflection of the P wave and the first deflection of the QRS complex.
+
+**QRS wave complex**:
+The three waves of the QRS complex represent ventricular depolarization. For the inexperienced, one of the most confusing aspects of ECG reading is the labeling of these waves. The rule is: if the wave immediately after the P wave is an upward deflection, it is an R wave; if it is a downward deflection, it is a Q wave: small Q waves correspond to depolarization of the interventricular septum. Q waves can also relate to breathing and are generally small and thin. They can also signal an old myocardial infarction (in which case they are big and wide)
+the R wave reflects depolarization of the main mass of the ventricles –hence it is the largest wave
+the S wave signifies the final depolarization of the ventricles, at the base of the heart
+ST segment
+The ST segment, which is also known as the ST interval, is the time between the end of the QRS complex and the start of the T wave. It reflects the period of zero potential between ventricular depolarization and repolarization.
+
+**T wave**:
+T waves represent ventricular repolarization (atrial repolarization is obscured by the large QRS complex).
 
 ## Architecture
 ![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/6ae5ccec-f953-4d72-9658-841fdbd3a4b3)
