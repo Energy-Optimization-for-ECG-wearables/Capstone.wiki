@@ -1,5 +1,5 @@
 ## Azure IoT Cloud Architecture
-![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/a6beefec-2633-49eb-bb1d-ab6864aabf73)
+![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/febd24c0-64a3-4eb3-b953-87d5dc4af480)
 
 1. IoT systems can ingest device data through the Azure IoT device SDKs, Azure RTOS, Azure Sphere, or Azure IoT Edge.
 2. IoT Hub, Azure IoT Hub Device Provisioning Service (DPS), or Azure Digital Twinse can provide device provisioning,
