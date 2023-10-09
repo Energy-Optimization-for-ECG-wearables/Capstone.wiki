@@ -1,5 +1,6 @@
 ## Architecture
-![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/b5a0675b-94a2-4eec-af18-718eecf45c6e)
+![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/6ae5ccec-f953-4d72-9658-841fdbd3a4b3)
+
 
 Where the 'Application chip' is just generic hardware (i.e. a Windows, Linux or macOS device), although it could also be an Arduino or Raspberry Pi for example.
 
