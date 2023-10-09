@@ -2,7 +2,7 @@
 ![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/6ae5ccec-f953-4d72-9658-841fdbd3a4b3)
 
 
-Where the 'Application chip' is just generic hardware (i.e. a Windows, Linux or macOS device), although it could also be an Arduino or Raspberry Pi for example.
+Where the 'Edge Device' is just generic hardware (i.e. a Windows, Linux or macOS device), although it could also be an Arduino or Raspberry Pi for example.
 
 ## NodeJS
 - All functionality of pc-ble-driver-js is exposed through its [api](https://github.com/NordicSemiconductor/pc-ble-driver-js/blob/master/api). Other directories in pc-ble-driver-js/ are for building, binding to C/C++, and testing, and a developer building an application on top of pc-ble-driver-js need not concern themselves with these details.
