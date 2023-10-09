@@ -1,3 +1,12 @@
+## What are we supposed to predict from ECG data?
+### The ECG Trace (https://www.ncbi.nlm.nih.gov/books/NBK2214/)
+The ECG machine processes the signals picked up from the skin by electrodes and produces a graphic representation of the electrical activity of the patient's heart. The basic pattern of the ECG is logical:
+* electrical activity towards a lead causes an upward deflection
+* electrical activity away from a lead causes a downward deflection
+* depolarization and repolarization deflections occur in opposite directions
+The basic pattern of this electrical activity was first discovered over a hundred years ago. It comprises three waves, which have been named P, QRS (a wave complex), and T
+2. https://www.ncbi.nlm.nih.gov/books/NBK536878/
+
 ## Architecture
 ![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/6ae5ccec-f953-4d72-9658-841fdbd3a4b3)
 
