@@ -1,5 +1,18 @@
 ## What are we supposed to predict from ECG data?
-### The ECG Trace (https://www.ncbi.nlm.nih.gov/books/NBK2214/)
+### The ECG Trace (https://www.ncbi.nlm.nih.gov/books/NBK2214/ and https://www.ncbi.nlm.nih.gov/books/NBK536878/)
+
+An ECG is used to see how the heart is functioning. It mainly records how often the heart beats (heart rate) and how regularly it beats (heart rhythm). It can give us important information, for instance about possible narrowing of the coronary arteries, a heart attack or an irregular heartbeat like [atrial fibrillation](https://www.ncbi.nlm.nih.gov/books/n/pmh_iqwig/glossary/def-item/def574/).
+
+Atrial fibrillation is a type of arrhythmia where the heart’s atria (the chambers where blood enters the heart) beat very rapidly and irregularly. This is not usually acutely life-threatening, but with time it can increase the risk of having a stroke. This is due to small blood clots that are then more likely to occur in the atria because the normal flow of blood is affected.
+
+### What does an ECG show? https://www.ncbi.nlm.nih.gov/books/NBK536878/
+If the heart is beating steadily, it will produce the typical ECG pattern: The first peak (P wave) shows how the electrical impulse (excitation) spreads across the two atria of the heart. The atria contract (squeeze), pumping blood into the ventricles, and then immediately relax. The electrical impulse then reaches the ventricles. This can be seen in the Q, R and S waves of the ECG, which is called the QRS complex. The ventricles contract. Then the T wave shows that the electrical impulse has stopped spreading, and the ventricles relax once again.
+
+**Heart diseases and irregular heartbeats can be detected in ECGs. What they look like and how they develop can help us find out what the underlying causes are.**
+
+![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/1b13d74b-779f-4800-9c23-519ca5272f65)
+
+
 The ECG machine processes the signals picked up from the skin by electrodes and produces a graphic representation of the electrical activity of the patient's heart. The basic pattern of the ECG is logical:
 * electrical activity towards a lead causes an upward deflection
 * electrical activity away from a lead causes a downward deflection
@@ -42,10 +55,6 @@ A distance of more than five small squares from the start of the P wave to the s
 
 **Q waves**
 A normal ECG has only very small Q waves. A downward deflection immediately following a P wave that is wider than two small squares or greater in height than a third of the subsequent R wave is significant: such Q waves can represent previous infarction (see [Figure 11](https://www.ncbi.nlm.nih.gov/books/NBK2214/figure/A112/?report=objectonly), previous page).
-
-**Many More...**
-
-A sinus-wave QRS should be treated immediately with calcium chloride, whilst hyperkalemia associated with lesser ECG changes can be treated with insulin/glucose infusion
 
 ## Sample Architecture
 ![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/6ae5ccec-f953-4d72-9658-841fdbd3a4b3)
