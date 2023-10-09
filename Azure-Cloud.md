@@ -1,3 +1,6 @@
+# Cloud Architecture
+![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/fd63514a-39fc-49af-865a-9d2e4e7ff43f)
+
 ## 1. What is Azure IoT device development? (https://learn.microsoft.com/en-us/azure/iot-develop/about-iot-develop)
 ### Device development paths
 This article discusses two common device development paths. Each path includes a set of related development options and tasks.
