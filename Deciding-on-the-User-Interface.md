@@ -9,19 +9,24 @@ We need more libraries support for the particular platform in which we are going
 
 4. Is there software support for the respective platform, Android iOS Flutter React Native
 
-| **Mobile application** | Description                                            | BLE library                                                                                   | Conclusion                                                                         |
-| ---------------------- | ------------------------------------------------------ | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Android                | Kotlin or Java (only Java is used for Azure functions) | Native BLE or [Kotlin-BLE-Library](https://github.com/NordicSemiconductor/Kotlin-BLE-Library) | While this is a good option, I don't have much confidence in using Android app dev |
-| iOS                    | Uses Swift but incompatible with Azure                 | Native or [IOS-BLE-Library](https://github.com/NordicSemiconductor/IOS-BLE-Library)           | Rejected due to incompatibility with Azure Cloud side                              |
-| Kivy (Python)          | Uses Python, compatible with Azure                     | [Android-BLE-Library](https://github.com/NordicSemiconductor/Android-BLE-Library)             | This seems like a plausible option but I do have to try out!                       |
+| **Mobile application**    | pros                 | cons                                                   | BLE library                                                                                                                                                    | Github ⭐⬆️ |
+| ------------------------- | -------------------- | ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| Android                   | pros                 | Kotlin or Java (only Java is used for Azure functions) | Native BLE or [Kotlin-BLE-Library](https://github.com/NordicSemiconductor/Kotlin-BLE-Library)                                                                  | inf       |
+| iOS                       | Uses Swift           | but incompatible with Azure                            | Native or [IOS-BLE-Library](https://github.com/NordicSemiconductor/IOS-BLE-Library)                                                                            | inf       |
+| Kivy (Python)             | its all in python    | not really sure how it will turn out                   | [Android-BLE-Library](https://github.com/NordicSemiconductor/Android-BLE-Library)                                                                              |           |
+| React Native (Typescript) | wide library support | not really confident                                   | [React Native BLE PLX](https://github.com/dotintent/react-native-ble-plx) and [react-native-ble-manager](https://github.com/innoveit/react-native-ble-manager) | 112k      |
 
-| **Desktop application** | Description                        | BLE Library        |
-| ----------------------- | ---------------------------------- | ------------------ |
-| NiceGUI (Python)        | ⚠️ need to try                      | *need to research* |
-| Reflex (Python)         | ⚠️ need to try                      | *need to research* |
-| Dash (Python)           | ⚠️ need to try                      | *need to research* |
-| Electron (Typescript)   | ⚠️ need to try                      | *need to research* |
-| Kivy (Python)           | Uses Python, compatible with Azure |                    |
+| **Desktop application**                            | pros                       | cons                                                                                                  | BLE Library        | Github ⭐⬆️     |
+| -------------------------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------ | ------------- |
+| [Textual](https://textual.textualize.io/) (Python) | its fast, runs in terminal | Does not have built-in support for images and does not really plot data (have to use another library) |                    | 21.6k         |
+| NiceGUI (Python)                                   | NiceGUI (Python)           | ⚠️ need to try                                                                                         | _need to research_ | ⚠️ need to try |
+| Reflex (Python)                                    | Reflex (Python)            | ⚠️ need to try                                                                                         | _need to research_ | ⚠️ need to try |
+| Dash (Python)                                      | Dash (Python)              | ⚠️ need to try                                                                                         | _need to research_ | ⚠️ need to try |
+| Electron (Typescript)                              | Electron (Typescript)      | ⚠️ need to try                                                                                         | _need to research_ | ⚠️ need to try |
+| Kivy (Python)                                      | Kivy (Python)              | ⚠️ need to try                                                                                         |                    | ⚠️ need to try |
+| customtkinter (Python)                             | customtkinter (Python)     | this library is under active development😱                                                             |                    | 8.6k          |
+
+I will be testing Kivy, NiceGUI, Reflex, Dash, Electron and React Native.
 
 ## Discussion on NiceGUI, Reflex
 - https://www.reddit.com/r/Python/comments/16p4rgd/tkinter_gradio_and_dearpygui/
