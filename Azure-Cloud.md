@@ -119,21 +119,41 @@ The SAS token method provides authentication for each call made by the device to
 
 You can set up and provision many devices at a time using the [IoT Hub Device Provisioning Service](https://learn.microsoft.com/en-us/azure/iot-dps/).
 
-### 4.4 What is an Azure Resource group?
+### 4.4 Act on device data
+IoT Hub gives you the ability to unlock the value of your device data with other Azure services so you can shift to predictive problem-solving rather than reactive management. Connect your IoT hub with other Azure services to do machine learning, analytics, and AI to act on real-time data, optimize processing, and gain deeper insights.
+
+### 4.5 Built-in endpoint collects device data by default
+A built-in endpoint collects data from your device by default. The data is collected using a request-response pattern over dedicated IoT device endpoints, is available for a maximum duration of seven days, and can be used to take actions on a device. Here is the data accepted by the device endpoint:
+
+* Send device-to-cloud messages.
+* Receive cloud-to-device messages.
+* Initiate file uploads.
+* Retrieve and update device twin properties.
+* Receive direct method requests.
+* For more information about IoT Hub endpoints, see [IoT Hub Dev Guide Endpoints](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-endpoints#list-of-built-in-iot-hub-endpoints)
+
+### 4.6 Message routing sends data to other endpoints
+Data can also be routed to different services for further processing. As the IoT solution scales out, the number of devices, volume of events, variety of events, and different services also varies. A flexible, scalable, consistent, and reliable method to route events is necessary to serve this pattern. Once a message route has been created, data stops flowing to the built-in-endpoint unless a fallback route has been configured. For a tutorial showing multiple uses of message routing, see the [Routing Tutorial](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-routing).
+
+IoT Hub supports setting up custom endpoints for various existing Azure services like Storage containers, Event Hubs, Service Bus queues, Service Bus topics, and Cosmos DB. Once the endpoint has been set up, you can route your IoT data to any of these endpoints to perform downstream data operations.
+
+IoT Hub also integrates with Event Grid, which enables you to fan out data to multiple subscribers. Event Grid is a fully managed event service that enables you to easily manage events across many different Azure services and applications. Made for performance and scale, it simplifies building event-driven applications and serverless architectures. The differences between message routing and using Event Grid are explained in the [Message Routing and Event Grid Comparison](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-event-grid-routing-comparison)
+
+### 4.7 What is an Azure Resource group?
 An Azure resource group is a logical container into which Azure resources are deployed and managed. 
 
-### 4.5 Deploying model
+## 5. Deploying model
 
 * https://www.kaggle.com/datasets/shayanfazeli/heartbeat
 * https://www.kaggle.com/code/gregoiredc/arrhythmia-on-ecg-classification-using-cnn
 
-## 5. To try out an end-to-end IoT solution, check out the IoT Hub quickstarts:
+## 6. To try out an end-to-end IoT solution, check out the IoT Hub quickstarts:
 
 * [Send telemetry from a device to IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/quickstart-send-telemetry-cli)
 * [Send telemetry from an IoT Plug and Play device to IoT Hub](https://learn.microsoft.com/en-us/azure/iot-develop/quickstart-send-telemetry-iot-hub?toc=/azure/iot-hub/toc.json&bc=/azure/iot-hub/breadcrumb/toc.json)
 * [Quickstart: Control a device connected to an IoT hub](https://learn.microsoft.com/en-us/azure/iot-hub/quickstart-control-device)
 
-## 6. Tools
+## 7. Tools
 - [Azure IoT Explorer](https://github.com/Azure/azure-iot-explorer/releases): Cross-platform, GUI-based utility to monitor and manage Azure IoT. If you're using Raspberry Pi as your development platform, we recommend that you install IoT Explorer on another computer. If you don't want to install IoT Explorer, you can use Azure CLI to perform the same steps.
 
 ## References
