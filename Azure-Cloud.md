@@ -12,6 +12,8 @@ connectivity, and management.
 Apps, Mobile Apps, Dynamics 365, Flow, and Logic Apps.
 For a detailed PaaS IoT reference architecture and discussion, see Azure IoT reference architecture.
 
+### Connecting IoT Devices to Azure: IoT Hub and Event Hubs
+
 ## Deploying model
 
 * https://www.kaggle.com/datasets/shayanfazeli/heartbeat
