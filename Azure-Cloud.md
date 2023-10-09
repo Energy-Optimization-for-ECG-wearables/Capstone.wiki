@@ -146,6 +146,7 @@ An Azure resource group is a logical container into which Azure resources are de
 
 * https://www.kaggle.com/datasets/shayanfazeli/heartbeat
 * https://www.kaggle.com/code/gregoiredc/arrhythmia-on-ecg-classification-using-cnn
+* https://www.mathworks.com/help/signal/ug/classify-ecg-signals-using-long-short-term-memory-networks.html
 
 ## 6. To try out an end-to-end IoT solution, check out the IoT Hub quickstarts:
 
