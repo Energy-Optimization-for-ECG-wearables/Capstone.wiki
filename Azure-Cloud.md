@@ -67,5 +67,11 @@ An IoT hub acts as a central message hub for bi-directional communication betwee
 * https://www.kaggle.com/datasets/shayanfazeli/heartbeat
 * https://www.kaggle.com/code/gregoiredc/arrhythmia-on-ecg-classification-using-cnn
 
+## To try out an end-to-end IoT solution, check out the IoT Hub quickstarts:
+
+* [Send telemetry from a device to IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/quickstart-send-telemetry-cli)
+* [Send telemetry from an IoT Plug and Play device to IoT Hub](https://learn.microsoft.com/en-us/azure/iot-develop/quickstart-send-telemetry-iot-hub?toc=/azure/iot-hub/toc.json&bc=/azure/iot-hub/breadcrumb/toc.json)
+* [Quickstart: Control a device connected to an IoT hub](https://learn.microsoft.com/en-us/azure/iot-hub/quickstart-control-device)
+
 ## Tools
 - [Azure IoT Explorer](https://github.com/Azure/azure-iot-explorer/releases): Cross-platform, GUI-based utility to monitor and manage Azure IoT. If you're using Raspberry Pi as your development platform, we recommend that you install IoT Explorer on another computer. If you don't want to install IoT Explorer, you can use Azure CLI to perform the same steps.
