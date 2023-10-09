@@ -26,7 +26,28 @@ The ST segment, which is also known as the ST interval, is the time between the 
 **T wave**:
 T waves represent ventricular repolarization (atrial repolarization is obscured by the large QRS complex).
 
-## Architecture
+#### ECG Abnormalities
+
+**Normal variations**
+
+* Small Q waves and inverted T waves in lead III often disappear on deep inspiration. Occasional septal Q waves can be seen in other leads.
+* ST elevation following an S wave ("high take off") is common in leads V2–V4 and is quite normal. Differentiating this from pathological ST elevation can be difficult and relies on the patient's history and the availability of a previous ECG. These "repolarization abnormalities" are more common in the young and in athletes.
+* T-wave inversion is common in Afro-Caribbean blacks.
+* U waves – small extra waves following T waves – are seen in hypokalemic patients, but can also represent a normal variant.
+* Ventricular extrasystoles – no P waves, broad and abnormal QRS complexes, and T waves interspersed between normal sinus rhythm – sometimes occur and do not require further investigation unless they are associated with symptoms (such as dizziness, palpitations, exercise intolerance, chest pain, shortness of breath) or occur several times every minute.
+
+**Pathological variations Long PR interval**
+
+A distance of more than five small squares from the start of the P wave to the start of the R wave (or Q wave if there is one) constitutes first-degree heart block (see [Figure 10](https://www.ncbi.nlm.nih.gov/books/NBK2214/figure/A109/?report=objectonly)). It rarely requires action, but in the presence of other abnormalities might be a sign of hyperkalemia, digoxin toxicity, or cardiomyopathy.
+
+**Q waves**
+A normal ECG has only very small Q waves. A downward deflection immediately following a P wave that is wider than two small squares or greater in height than a third of the subsequent R wave is significant: such Q waves can represent previous infarction (see [Figure 11](https://www.ncbi.nlm.nih.gov/books/NBK2214/figure/A112/?report=objectonly), previous page).
+
+**Many More...**
+
+A sinus-wave QRS should be treated immediately with calcium chloride, whilst hyperkalemia associated with lesser ECG changes can be treated with insulin/glucose infusion
+
+## Sample Architecture
 ![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/6ae5ccec-f953-4d72-9658-841fdbd3a4b3)
 
 Where the 'Edge Device' is just generic hardware (i.e. a Windows, Linux or macOS device), although it could also be an Arduino or Raspberry Pi for example.
