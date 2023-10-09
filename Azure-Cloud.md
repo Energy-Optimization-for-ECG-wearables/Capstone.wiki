@@ -1,3 +1,66 @@
+## What is Azure IoT device development? (https://learn.microsoft.com/en-us/azure/iot-develop/about-iot-develop)
+### Device development paths
+This article discusses two common device development paths. Each path includes a set of related development options and tasks.
+General device development: Aligns with modern development practices, targets higher-order languages, and executes on a general-purpose operating system such as Windows or Linux.
+
+If your device is able to run a general-purpose operating system, we recommend following the [General device development](https://learn.microsoft.com/en-us/azure/iot-develop/about-iot-develop#general-device-development) path. It provides a richer set of development options.
+
+Embedded device development: Describes development targeting resource constrained devices. Often you use a resource-constrained device to reduce per unit costs, power consumption, or device size. These devices have direct control over the hardware platform they execute on.
+
+### Selecting a service
+A key step in the development process is selecting a service to connect your devices to. There are two primary Azure IoT service options for connecting and managing devices: IoT Hub, and IoT Central.
+
+✅[Azure IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/about-iot-hub). Use Iot Hub to host IoT applications and connect devices. IoT Hub is a platform-as-a-service (PaaS) application that acts as a central message hub for bi-directional communication between IoT applications and connected devices. IoT Hub can scale to support millions of devices. Compared to other Azure IoT services, IoT Hub offers the greatest control and customization over your application design. It also offers the most developer tool options for working with the service, at the cost of some increase in development and management complexity.
+
+❌[Azure IoT Central](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central). IoT Central is designed to simplify the process of working with IoT solutions. You can use it as a proof of concept to evaluate your IoT solutions. IoT Central is a software-as-a-service (SaaS) application that provides a web UI to simplify the tasks of creating applications, and connecting and managing devices. IoT Central uses IoT Hub to create and manage applications, but keeps most details transparent to the user.
+
+### Tools to connect and manage devices
+After you have selected hardware and a device SDK to use, you have several options of developer tools. You can use these tools to connect your device to IoT Hub, and manage them. The following table summarizes common tool options.
+
+<html>
+<body>
+<!--StartFragment-->
+
+Azure portal | Create an IoT hub with Azure portal | Browser-based portal for IoT Hub and devices. Also works with other Azure resources including IoT Central.
+-- | -- | --
+Azure IoT Explorer | Azure IoT Explorer | Can't create IoT hubs. Connects to an existing IoT hub to manage devices. Often used with CLI or Portal.
+Azure CLI | Create an IoT hub with CLI | Command-line interface for creating and managing IoT applications.
+Azure PowerShell | Create an IoT hub with PowerShell | PowerShell interface for creating and managing IoT applications
+Azure IoT Tools for VS Code | Create an IoT hub with Tools for VS Code | VS Code extension for IoT Hub applications.
+
+<!--EndFragment-->
+</body>
+</html>
+
+## What Azure technologies and services can you use to create IoT solutions? (https://learn.microsoft.com/en-us/azure/iot/iot-services-and-technologies)
+### Devices and device SDKs
+You can further simplify how you create the embedded code for your devices by following the [IoT Plug and Play](https://learn.microsoft.com/en-us/azure/iot-develop/overview-iot-plug-and-play) conventions. IoT Plug and Play enables solution developers to integrate devices with their solutions without writing any embedded code. At the core of IoT Plug and Play, is a device capability model schema that describes device capabilities. Use the device capability model to configure a cloud-based solution such as an IoT Central application.
+
+* [Azure IoT Edge](https://learn.microsoft.com/en-us/azure/iot-edge/about-iot-edge) lets you offload parts of your IoT workload from your Azure cloud services to your devices. IoT Edge can reduce latency in your solution, reduce the amount of data your devices exchange with the cloud, and enable off-line scenarios. You can manage IoT Edge devices from IoT Central.
+
+* [Azure Sphere](https://learn.microsoft.com/en-us/azure-sphere/product-overview/what-is-azure-sphere) is a secured, high-level application platform with built-in communication and security features for internet-connected devices. It includes a secured microcontroller unit, a custom Linux-based operating system, and a cloud-based security service that provides continuous, renewable security.
+
+### Custom solutions
+To build an IoT solution from scratch, use one or more of the following Azure IoT technologies and services:
+
+### Cloud connectivity
+The [Azure IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/about-iot-hub) service enables reliable and secure bidirectional communications between millions of IoT devices and a cloud-based solution. [Azure IoT Hub Device Provisioning Service](https://learn.microsoft.com/en-us/azure/iot-dps/about-iot-dps) is a helper service for IoT Hub. The service provides zero-touch, just-in-time provisioning of devices to the right IoT hub without requiring human intervention. These capabilities enable customers to provision millions of devices in a secure and scalable manner.
+
+IoT Hub is a core component and you can use it to meet IoT implementation challenges such as:
+
+* High-volume device connectivity and management.
+* High-volume telemetry ingestion.
+* Command and control of devices.
+* Device security enforcement.
+
+### Data and analytics
+IoT devices typically generate large amounts of time series data, such as temperature readings from sensors. [Azure Data Explorer](https://learn.microsoft.com/en-us/azure/data-explorer/ingest-data-iot-hub-overview) can connect to an IoT hub, read the telemetry stream from your devices, store that data, and enable you to query and visualize it.
+
+### Actions and notifications
+A solution may required automated actions based on device data. For example, you may want to send an email or text message when a device reports a critical condition.
+
+[Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview) is a serverless compute service that enables you to run code on-demand without having to explicitly provision or manage infrastructure. Use Azure Functions to create event-driven, serverless apps that can run actions in response to conditions identified in telemetry streams.
+
 ## Azure IoT Cloud Architecture
 ![image](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/febd24c0-64a3-4eb3-b953-87d5dc4af480)
 
