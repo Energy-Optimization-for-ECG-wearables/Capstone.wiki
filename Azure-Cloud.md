@@ -12,7 +12,7 @@ connectivity, and management.
 Apps, Mobile Apps, Dynamics 365, Flow, and Logic Apps.
 For a detailed PaaS IoT reference architecture and discussion, see Azure IoT reference architecture.
 
-### Connecting IoT Devices to Azure: IoT Hub and Event Hubs
+## Connecting IoT Devices to Azure: IoT Hub and Event Hubs
 Azure provides two key services, Azure IoT Hub and Azure Event Hubs, for handling data connectivity and communication in the cloud. While both can ingest large volumes of data with low latency and high reliability, they have distinct purposes.
 
 1. Azure IoT Hub:
@@ -27,15 +27,39 @@ Azure provides two key services, Azure IoT Hub and Azure Event Hubs, for handlin
    - Additional Features: Includes Event Hubs Capture and Auto-Inflate for scalability and big data application support.
    - Usage in IoT: IoT Hub utilizes Event Hubs for its telemetry data flow, leveraging Event Hubs' robust capabilities.
 
-In summary, both Azure IoT Hub and Azure Event Hubs are designed for massive-scale data ingestion. However, IoT Hub is specialized for IoT-specific requirements and offers rich capabilities for maximizing the value of connecting IoT devices to Azure. Starting with IoT Hub for data ingestion ensures access to comprehensive IoT features as your business and technical needs evolve. For detailed comparisons between IoT Hub and Event Hubs, refer to the provided table for evaluating IoT capabilities. https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-compare-event-hubs
+In summary, both Azure IoT Hub and Azure Event Hubs are designed for massive-scale data ingestion. However, IoT Hub is specialized for IoT-specific requirements and offers rich capabilities for maximizing the value of connecting IoT devices to Azure. Starting with IoT Hub for data ingestion ensures access to comprehensive IoT features as your business and technical needs evolve. For detailed comparisons between IoT Hub and Event Hubs, refer to the provided table for evaluating IoT capabilities. 
 
-### IoT concepts and Azure IoT Hub
+Reference: https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-compare-event-hubs
 
+### IoT concepts and Azure IoT Hub (https://learn.microsoft.com/en-us/azure/iot-hub/iot-concepts-and-iot-hub)
+Azure IoT Hub is a managed service hosted in the cloud that acts as a central message hub for communication between an IoT application and its attached devices. You can connect millions of devices and their backend solutions reliably and securely. Almost any device can be connected to an IoT hub. Several messaging patterns are supported, including device-to-cloud telemetry, uploading files from devices, and request-reply methods to control your devices from the cloud. IoT Hub also supports monitoring to help you track device creation, device connections, and device failures.
 
-#### What is an Azure Resource group?
+You can integrate IoT Hub with other Azure services to build complete, end-to-end solutions. For example, use:
+
+* [Azure Event Grid](https://learn.microsoft.com/en-us/azure/event-grid/) to enable your business to react quickly to critical events in a reliable, scalable, and secure manner.
+
+* [Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/) to automate business processes.
+
+* [Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/) to add machine learning and AI models to your solution.
+
+* [Azure Stream Analytics](https://learn.microsoft.com/en-us/azure/stream-analytics/) to run real-time analytic computations on the data streaming from your devices.
+
+### Act on device data
+IoT Hub gives you the ability to unlock the value of your device data with other Azure services so you can shift to predictive problem-solving rather than reactive management. Connect your IoT hub with other Azure services to do machine learning, analytics, and AI to act on real-time data, optimize processing, and gain deeper insights.
+
+### Device identity and authentication
+Every IoT hub has an identity registry that stores information about the devices and modules permitted to connect to it. Before a device or module can connect, there must be an entry for that device or module in the IoT hub's identity registry. A device or module authenticates with the IoT hub based on credentials stored in the identity registry.
+
+We support two methods of authentication between the device and the IoT hub. You can use SAS token-based authentication or X.509 certificate authentication.
+
+The SAS token method provides authentication for each call made by the device to IoT Hub by associating the symmetric key to each call. X.509 authentication allows authentication of an IoT device at the physical layer as part of the Transport Layer Security (TLS) standard connection establishment. The choice between the two methods is primarily dictated by how secure the device authentication needs to be, and availability of secure storage on the device (to store the private key securely).
+
+You can set up and provision many devices at a time using the [IoT Hub Device Provisioning Service](https://learn.microsoft.com/en-us/azure/iot-dps/).
+
+### What is an Azure Resource group?
 An Azure resource group is a logical container into which Azure resources are deployed and managed. 
 
-#### What is an Azure IoT Hub?
+### What is an Azure IoT Hub?
 An IoT hub acts as a central message hub for bi-directional communication between your IoT application and devices
 
 ### Deploying model
