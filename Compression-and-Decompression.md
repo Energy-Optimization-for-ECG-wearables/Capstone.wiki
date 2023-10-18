@@ -3,3 +3,7 @@
 - What algorithms are we going to perform testing?
 - 
 
+
+## Frameworks
+- TFlite
+- TinyML https://neuton.ai/frmwrk
