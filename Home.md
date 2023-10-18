@@ -1,15 +1,15 @@
-**Project Title:** Machine Learning-Based ECG Data Processing for Heart Equipment Efficiency
+# **Project Title:** Machine Learning-Based ECG Data Processing for Heart Equipment Efficiency
 
 ![CAPSTONE FLOW CHART (1)](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/6b9cf299-6d9a-40f0-a05c-f18a4a43b370)
 ![CAPSTONE FLOW CHART (2)](https://github.com/shankar-shiv/FYP-Energy-Optimisation/assets/27565752/041b55f5-ce05-4f08-b6f2-90edd693afe1)
 
 https://miro.com/app/board/uXjVMg91aNI=/?share_link_id=525940594520
 
-**Introduction:**
+## **Introduction:**
 
 Cardiovascular diseases (CVD) represent a significant global health challenge, contributing to a substantial portion of worldwide mortality [1]. In response to this pressing issue, our project aims to harness the power of machine learning for enhancing the efficiency of heart equipment. This report outlines the scope, objectives, and the proposed workflow for our project.
 
-**Project Scope:**
+## **Project Scope:**
 
 Our project encompasses the following key aspects:
 
@@ -21,7 +21,7 @@ Our project encompasses the following key aspects:
 
 4. **NRF 53 Series Hardware:** We will utilize NRF 53 series hardware, including the Power Profiler Kit, to measure power consumption and optimize power efficiency.
 
-**Proposed Workflow:**
+## **Proposed Workflow:**
 
 The project will follow the following workflow:
 
@@ -35,13 +35,16 @@ The project will follow the following workflow:
 
 5. **Results Dissemination:** The final results will be communicated back to either the desktop application or the mobile application.
 
-**Conclusion:**
+## **Conclusion:**
 
 This report serves as an overview of our project's objectives, scope, and proposed workflow. By integrating machine learning, hardware optimization, and efficient data processing, we aim to contribute to the development of more effective and power-efficient heart monitoring equipment. This project holds the potential to make a significant impact on the healthcare industry and improve patient outcomes.
 
 For more detailed information and updates on our project, please refer to the GitHub wiki page, which will serve as a central resource for all team members to stay informed and collaborate effectively.
 
-**References:**
+## Developer Setup 
+* https://blog.golioth.io/program-mcu-from-wsl2-with-usb-support/
+
+## **References:**
 
 * [1] “World Health Statistics 2013,” World Health Organisation.
 
