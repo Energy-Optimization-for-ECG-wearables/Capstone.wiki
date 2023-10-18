@@ -7,3 +7,5 @@
 ## Frameworks
 - TFlite
 - TinyML https://neuton.ai/frmwrk
+- https://github.com/facebook/zstd
+- https://github.com/tensorflow/compression
