@@ -1,6 +1,6 @@
 # Different classification for heartbeats
 
-<img src="https://github.com/Energy-Optimization-for-ECG-wearables/Capstone/assets/27565752/7ef89584-787c-45cf-b6de-741277187ad7" alt="" width=500" height="500">
+<img src="https://github.com/Energy-Optimization-for-ECG-wearables/Capstone/assets/27565752/7ef89584-787c-45cf-b6de-741277187ad7" alt="heartbeat classification" width="500" height="500">
 
 The above image shows the 5 heartbeat categories which we need to perform our final prediction.
 Each beat is annotated by at least two cardiologists. We use annotations in this dataset to create five different beat categories in accordance with Association for the Advancement of Medical Instrumentation (AAMI) EC57 standard
@@ -23,5 +23,5 @@ The steps used for extracting beats from an ECG signal are as follows (see Fig. 
 The suggested beat extraction method is simple and effective in extracting R-R intervals from signals with different morphologies. For example, we have not used any form of filtering or any processing that makes any assumption about the signal morphology or spectrum. Additionally, all the extracted beats have identical lengths which is essential for being used as inputs to the subsequent processing parts. (Kachuee et al., 2018)
 
 # Architecture of the neural network
-<img src="https://github.com/Energy-Optimization-for-ECG-wearables/Capstone/assets/27565752/907c674a-ecc4-4103-a4ea-42d4e5d1e665" alt="" width=500" height="800">
+<img src="https://github.com/Energy-Optimization-for-ECG-wearables/Capstone/assets/27565752/907c674a-ecc4-4103-a4ea-42d4e5d1e665" alt="" width="500" height="800">
 
