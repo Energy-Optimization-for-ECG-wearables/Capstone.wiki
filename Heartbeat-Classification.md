@@ -25,3 +25,8 @@ The suggested beat extraction method is simple and effective in extracting R-R i
 # Architecture of the neural network
 <img src="https://github.com/Energy-Optimization-for-ECG-wearables/Capstone/assets/27565752/907c674a-ecc4-4103-a4ea-42d4e5d1e665" alt="" width="500" height="800">
 
+Here, all convolution layers are applying 1-D convolution through time and each have 32 kernels of size 5. We also use max pooling of size 5 and stride 2 in all pooling layers. The predictor network consists of five residual blocks followed by two fully-connected layers with 32 neurons each and a softmax layer to predict output class probabilities. Each residual block contains two convolutional layers, two ReLU nonlinearities [19], a residual skip connection [20], and a pooling layer. In total, the resulting network is a deep network consisting of 13 weight layers.
+
+# Transfer Learning for other tasks such as MI Prediction
+After training the network as shown above, we use the output activations of the very last convolution layer as a representation of input beats. Here, we use this representation as input to a two layer fully-connected network with 32 neurons at each layer to predict MI. It is noteworthy to mention that during the training for the MI prediction task, we freeze the weights for all other layers aside from the last two. In other words, we only train the last two network layers and use the learned representation of the above architecture.
+
