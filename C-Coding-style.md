@@ -14,6 +14,8 @@
 * https://github.com/uhub/awesome-c
 * https://github.com/nothings/single_file_libs
 * https://github.com/nothings/stb
+* https://www.reddit.com/r/C_Programming/comments/83s7o8/awesome_c_a_curated_list_of_c_good_stuff/
+    * https://github.com/inputsh/awesome-c
 
 | library [from stb ](https://github.com/nothings/stb)                       | description                                                       |
 | -------------------------------------------------------------------------- | ----------------------------------------------------------------- |
@@ -36,12 +38,49 @@
 #include <string.h>
 #include <ctype.h>
 ```
+### Categories:
 
-
-
-
-* https://www.reddit.com/r/C_Programming/comments/83s7o8/awesome_c_a_curated_list_of_c_good_stuff/
-    * https://github.com/inputsh/awesome-c
+  - general purpose
+    - [data structures](#data-structures)
+    - [string processing](#strings)
+    - [scripting](#scripting)
+    - [hashing](#hashing)
+  - mathematics
+    - [vector math](#vectors)
+    - [geometry math](#geometry-math)
+    - [general math](#math)
+  - parsing
+    - [JSON](#json)
+    - [YAML](#yaml)
+    - [CSV](#csv)
+    - [other serialization](#serialization)
+    - [argv argument processing](#argv)
+    - [other parsing](#parsing)
+  - graphics
+    - [textmode](#graphics-text)
+    - [2D graphics](#graphics-2d)
+    - [3D graphics](#graphics-3d)
+    - [3D geometry file processing](#geometry-file)
+    - [image loading, saving, & processing](#images)
+  - audio/video/data compression
+    - [compression](#compression)
+    - [audio processing & files](#audio)
+    - [video](#video)
+  - [videogames](#videogames)
+  - operating system features
+    - [files and filenames](#files--filenames)
+    - [multithreading](#multithreading)
+    - [networking](#network)
+    - [hardware interfacing](#hardware)
+  - debugging, profiling, testing
+    - [debugging](#debugging)
+    - [profiling](#profiling)
+    - [unit testing etc.](#unit-testing)
+  - other
+    - [AI](#ai)
+    - [cryptography](#crypto)
+    - [user interface](#user-interface)
+    - [miscellaneous](#miscellaneous)
 
 ## FAQ
 * [Do you have any advice on how to create my own single-file library?](https://github.com/nothings/stb#do-you-have-any-advice-on-how-to-create-my-own-single-file-library)
