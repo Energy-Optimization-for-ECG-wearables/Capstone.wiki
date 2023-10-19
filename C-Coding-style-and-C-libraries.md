@@ -38,6 +38,9 @@
 #include <string.h>
 #include <ctype.h>
 ```
+Some of the libraries we need are:
+* 
+
 ### Categories:
 
   - general purpose
