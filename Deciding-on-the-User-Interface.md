@@ -7,7 +7,10 @@ We need more libraries support for the particular platform in which we are going
 
 3. What is the platform we are aiming for (Desktop, Mobile application or Web)?
 
-4. Is there software support for the respective platform, Android iOS Flutter React Native
+4. Is there software support for the respective platform, Android iOS Flutter React Native?
+
+5. How about we create something similar to a Google Nest Hub? 
+https://github.com/espressif/esp-box/blob/master/docs/hardware_overview/esp32_s3_box_3/hardware_overview_for_box_3.md
 
 | **Mobile application**    | pros                               | cons                                                                 | BLE library                                                                                                                                                    | Github ⭐⬆️ |
 | ------------------------- | ---------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
