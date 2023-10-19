@@ -1,5 +1,4 @@
-# Compression
-Lossy compression methods include DCT (Discrete Cosine Transform), Vector Quantisation, and Transform Coding while Lossless compression methods include RLE (Run Length Encoding), string-table compression, LZW (Lempel Ziff Welch), and zlib.
+Lossy compression methods include DCT (Discrete Cosine Transform), Vector Quantisation, and Transform Coding while Lossless compression methods include RLE (Run Length Encoding), string-table compression, LZW (Lempel Ziff Welch), and zlib. In this project, we focus only on lossless algorithms.
 
 ## Guiding questions
 - How exactly are we going to do? Need more concrete plan like a _**detailed**_ (_emphasis_) flowchart
