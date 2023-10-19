@@ -67,6 +67,12 @@ github repository(kmeelu)
 ## Benchmarks
 The benchmark uses lzbench, compiled with GCC v8.2.0 on Linux 64-bits (Ubuntu 4.18.0-17). The reference system uses a Core i7-1260p CPU @ 4GHz.
 
+|  Compressor             | Ratio   | Compression | Decompression |
+|  ----------             | -----   | ----------- | ------------- |
+|  memcpy                 |  1.000  | 13700 MB/s  |  13700 MB/s   |
+|**LZ4 default (v1.9.0)** |**2.101**| **780 MB/s**| **4970 MB/s** |
+| [zlib] deflate 1.2.11 -1|  2.730  |   100 MB/s  |    415 MB/s   |
+
 | Compressor                    | Compression ratio (CR) | Compression speed (Mb/s) | Decompression speed (Mb/s) | Assigned to |
 | ----------------------------- | ---------------------- | ------------------------ | -------------------------- | ----------- |
 | SVD and PRD                   |                        |                          |                            | Faruq       |
