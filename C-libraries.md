@@ -1,12 +1,6 @@
-## Guiding questions
-* What is C coding style and do we really need one?
-* When there are many coding styles, which do we follow?
-* What are some of the things which we need to take note, when working with embedded systems?
+# A list of awesome C libraries 
 
-## C-Coding styles
-* https://github.com/MaJerle/c-code-style
-
-## C Utility
+## C Utility libraries
 * https://github.com/MaJerle/lwutil
 
 ## Awesome C libraries and tools
