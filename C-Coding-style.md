@@ -14,7 +14,18 @@
 * https://github.com/uhub/awesome-c
 * https://github.com/nothings/single_file_libs
 * https://github.com/nothings/stb
+
+| library [from stb ](https://github.com/nothings/stb)                       | description                                                       |
+| -------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| [stb_ds.h](https://github.com/nothings/stb/blob/master/stb_ds.h)           | typesafe dynamic array and hash tables for C, will compile in C++ |
+| [stb_sprintf.h](https://github.com/nothings/stb/blob/master/stb_sprintf.h) | fast sprintf, snprintf for C/C++                                  |
+| [stb_sprintf.h](https://github.com/nothings/stb/blob/master/stb_sprintf.h) | fast sprintf, snprintf for C/C++                                  |
+
 * https://www.reddit.com/r/C_Programming/comments/32iwtv/what_are_your_picks_for_the_best_c_libraries/
+* [Other lists](https://github.com/nothings/single_file_libs#other-lists)
+    Also you might be interested in other related, but different lists:
+    * [clib](https://github.com/clibs/clib/wiki/Packages): list of (mostly) small single C functions (licenses not listed)
+    * [CCAN](https://ccodearchive.net/list.html): package of lots of shareable C functions (mixed licenses)
 
 ### What are your picks for the best C libraries
 
@@ -25,9 +36,6 @@
 #include <string.h>
 #include <ctype.h>
 ```
-
-* https://github.com/nothings/stb
-    * Some of the libraries suited to our purpose
 
 
 
