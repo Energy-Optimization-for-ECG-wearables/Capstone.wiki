@@ -87,3 +87,24 @@
     * Yes. https://github.com/nothings/stb/blob/master/docs/stb_howto.txt
 * [JSON Parsing](https://github.com/nothings/single_file_libs#json-parsing)
     * There are a lot of JSON parsers listed here. For some analysis and performance results, check out https://github.com/miloyip/nativejson-benchmark
+* There are also these XML libraries, but I am so significantly not a fan of XML that I've consigned these to the basement to make you think twice.
+
+- parsing: [tinyxml2](https://github.com/leethomason/tinyxml2): XML (zlib license)
+- parsing: [pugixml](http://pugixml.org/): XML (MIT license)
+- parsing: [yxml](https://dev.yorhel.nl/yxml): XML (MIT license)
+
+* Can I link directly to this list?
+
+Yes. [This is the preferred link.](https://github.com/nothings/single_file_libs)
+
+* Why isn't library XXX which is made of 3 or more files on this list?
+
+I draw the line arbitrarily at 2 files at most. (Note that some libraries that appear to
+be two files require a separate LICENSE file, which made me leave them out). Some of these
+libraries are still easy to drop into your project and build, so you might still be ok with them.
+But since people come to stb for single-file public domain libraries, I feel that starts
+to get too far from what we do here.
+
+### Why isn't SQLite's amalgamated build on this list?
+
+Come on. HAHAHAHAHAHAHAHAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
