@@ -5,3 +5,4 @@
 
 ## C-Coding styles
 * https://github.com/MaJerle/c-code-style
+* https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html
