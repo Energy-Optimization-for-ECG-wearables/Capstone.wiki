@@ -7,6 +7,7 @@
 * https://github.com/MaJerle/c-code-style
 * https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html
 * https://www.kernel.org/doc/html/v4.10/process/coding-style.html#typedefs, https://www.kernel.org/doc/html/latest/process/coding-style.html from the man himself, Linus Torvalds!
+* Google's C++ coding standards, https://google.github.io/styleguide/cppguide.html
 * https://www.reddit.com/r/embedded/comments/t23pcs/comment/hym2dul/?utm_source=share&utm_medium=web2x&context=3
   - Most of these aren't embedded specific, but good to repeat regardless:
   - Keep functions small and focused. Some people say by they should never be more than 100 lines. If it starts getting to be more than that it may be time to break things out or simplify.
