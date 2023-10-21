@@ -7,6 +7,23 @@
 * https://github.com/MaJerle/c-code-style
 * https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html
 * https://www.kernel.org/doc/html/v4.10/process/coding-style.html#typedefs, https://www.kernel.org/doc/html/latest/process/coding-style.html from the man himself, Linus Torvalds!
+* https://www.reddit.com/r/embedded/comments/t23pcs/comment/hym2dul/?utm_source=share&utm_medium=web2x&context=3
+  - Most of these aren't embedded specific, but good to repeat regardless:
+  - Keep functions small and focused. Some people say by they should never be more than 100 lines. If it starts getting to be more than that it may be time to break things out or simplify.
+  - Use descriptive names. Don't be afraid to rename things if you come across a bad name! Arguably if things have good names, comments become irrelevant...
+  - DRY (Don't Repeat Yourself). If you find yourself manually writing duplicate code, find ways to use the language to reduce/eliminate it.
+  - Use abstractions! Especially try to abstract/mock your hardware so you can test on regular machines. But everything should have multiple "layers" so you can think about them in simpler terms.
+  - Test as often and as rigorously as you can on as much of your code as possible.
+  - Optimize late. It's generally a good idea to get things working as early as possible, and then find the areas that need refining/tuning.
+  - Write for humans, not computers. Generally you should favor readable code to everything else, unless you have a good reason otherwise.
+  - If something is confusing/difficult to use, write some utilities around it that make it harder to use incorrectly.
+  - Whenever a computer/tool can do something better than a human can, use it (and make it impossible to not use). Some specific examples:
+  - Sanitizers (AddressSanitizer and UndefinedBehaviorSanitizer at minimum, but others are also good for special cases).
+  - Linters ex. clang-tidy
+  - Code formatting ex. clang-format
+  - Compile with -WError and as many warnings as you can get.
+  - Compile (at least hardware-abstracted unit tests) with multiple (ideally modern) compilers
+  - There are undoubtedly other things that I've forgotten, so please add more if you think of them!
 
 ## Embedded C-Concepts
 1. Macros & the preprocessor, pointers & memory management, concurrency, bit manipulation, when to use volatile and const, signed vs unsigned types, a bit of inline assembly
