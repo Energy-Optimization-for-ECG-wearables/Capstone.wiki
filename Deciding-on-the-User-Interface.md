@@ -12,6 +12,12 @@ We need more libraries support for the particular platform in which we are going
 5. How about we create something similar to a Google Nest Hub? 
 https://github.com/espressif/esp-box/blob/master/docs/hardware_overview/esp32_s3_box_3/hardware_overview_for_box_3.md
 
+6. **Since we are only left with BLE option, and it is difficult for me to setup a mobile application, onw good solution I porpose is to develop something like Google Nest Hub with a HMI (Human Machine Interface)?**
+![image](https://github.com/Energy-Optimization-for-ECG-wearables/Capstone/assets/27565752/caadc9d5-aa31-4e7d-b995-86f503e58660)
+
+
+## Comparisons
+
 | **Mobile application**    | pros                               | cons                                                                 | BLE library                                                                                                                                                    | Github ⭐⬆️ |
 | ------------------------- | ---------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
 | Android                   | the best if possible               | Kotlin or Java (only Java is used for Azure functions)               | Native BLE or [Kotlin-BLE-Library](https://github.com/NordicSemiconductor/Kotlin-BLE-Library)                                                                  | inf       |
