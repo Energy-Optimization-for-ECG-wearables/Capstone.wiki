@@ -6,7 +6,7 @@
 ## C-Coding styles
 * https://github.com/MaJerle/c-code-style
 * https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html
-* https://www.kernel.org/doc/html/v4.10/process/coding-style.html#typedefs from the man himself, Linus Torvalds!
+* https://www.kernel.org/doc/html/v4.10/process/coding-style.html#typedefs, https://www.kernel.org/doc/html/latest/process/coding-style.html from the man himself, Linus Torvalds!
 
 ## Embedded C-Concepts
 1. Macros & the preprocessor, pointers & memory management, concurrency, bit manipulation, when to use volatile and const, signed vs unsigned types, a bit of inline assembly
