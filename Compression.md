@@ -82,6 +82,8 @@ The benchmark uses lzbench, compiled with GCC v8.2.0 on Linux 64-bits (Ubuntu 4.
 | zstd                          |                        |                          |                            | Shiva       |
 | wavelet-based-ecg-compression |                        |                          |                            | Shiva       |
 
+Measure python execution times using, https://stackoverflow.com/questions/1557571/how-do-i-get-time-of-a-python-programs-execution and in C
+
 ## Frameworks
 - TFlite
 - TinyML https://neuton.ai/frmwrk
