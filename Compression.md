@@ -20,10 +20,6 @@ There are 3 main python implementations
 ### 2. Lempel-ziv
 This algorithm compresses repetitive sequences of data very well. Since the codewords are 12 bits, any single encoded character will expand the data size rather than reduce it.
 
-```bash
-
-```
-
 #### Advantages of LZW over Huffman: 
 
 * LZW requires no prior information about the input data stream.
