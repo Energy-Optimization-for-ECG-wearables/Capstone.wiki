@@ -44,3 +44,4 @@ I will be testing Dash, Kivy, Reflex, React Native (both in expo and electron js
 
 ### References
 - [nRF Connect for Desktop](https://nordicsemiconductor.github.io/pc-nrfconnect-docs/)
+- https://github.com/espressif/esp-box
