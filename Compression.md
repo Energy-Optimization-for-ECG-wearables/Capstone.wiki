@@ -7,20 +7,12 @@ Lossy compression methods include DCT (Discrete Cosine Transform), Vector Quanti
 
 ## Algorithms
 
-### LZ4 - Extremely fast compression
-
-There are 3 main python implementations
-* Python multi-threadable | Iotic Labs | https://pypi.python.org/pypi/py-lz4framed
-* Python standard handlers | Jonathan Underwood | https://pypi.python.org/pypi/lz4 ✅
-* Python | Christopher Jackson | https://github.com/darkdragn/lz4tools
-
-## Brief introduction
 ### 1. SVD and PRD
 
 ### 2. Lempel-ziv
 This algorithm compresses repetitive sequences of data very well. Since the codewords are 12 bits, any single encoded character will expand the data size rather than reduce it.
 
-#### Advantages of LZW over Huffman: 
+Advantages of LZW over Huffman: 
 
 * LZW requires no prior information about the input data stream.
 * LZW can compress the input stream in one single pass.
@@ -33,7 +25,7 @@ This algorithm compresses repetitive sequences of data very well. Since the code
   
 * Dynamic Compression: LZW uses a dynamic compression algorithm, meaning it adapts to the data being compressed, which allows it to achieve high compression ratios even for data with repetitive patterns.
 
-#### Disadvantages:
+Disadvantages:
 * Patent Issues: LZW compression was patented in the 1980s, and for many years its use was subject to licensing fees, which limited its adoption in some applications.
 
 * Memory Requirements: LZW compression requires significant memory to maintain the compression dictionary, which can be a problem for applications with limited memory resources.
@@ -42,16 +34,23 @@ This algorithm compresses repetitive sequences of data very well. Since the code
 
 * Limited Applicability: LZW compression is particularly effective for text-based data, but may not be as effective for other types of data, such as images or video, which have different compression requirements.
 
-#### Resources:  
+### Implementation:  
 
-[LZW (Lempel–Ziv–Welch) Compression technique Geeks for Geeks](https://www.geeksforgeeks.org/lzw-lempel-ziv-welch-compression-technique/)
-mit.edu
-Dave.Marshall
-duke.edu
-michael.dipperstein
-LZW(Youtube)
-faculty.kfupm.edu.sa
-github repository(kmeelu)
+#### Python [LZW (Lempel–Ziv–Welch) 
+* Compression technique Geeks for Geeks](https://www.geeksforgeeks.org/lzw-lempel-ziv-welch-compression-technique/)
+
+There are 3 main python implementations
+* Python multi-threadable | Iotic Labs | https://pypi.python.org/pypi/py-lz4framed
+* Python standard handlers | Jonathan Underwood | https://pypi.python.org/pypi/lz4 ✅
+* Python | Christopher Jackson | https://github.com/darkdragn/lz4tools
+
+#### C language
+
+* Which one of the method to use?
+There exists Block, Frame and Streaming formats.
+
+* The raw LZ4 block compression format is detailed within lz4_Block_format.
+**Arbitrarily long files or data streams are compressed using multiple blocks, for streaming requirements.** These blocks are organized into a frame, defined into lz4_Frame_format. Interoperable versions of LZ4 must also respect the frame format.
 
 ### 3. Brotli
 
