@@ -5,9 +5,10 @@ Lossy compression methods include DCT (Discrete Cosine Transform), Vector Quanti
 - What algorithms are we going to perform testing?
 - 
 
-## Algorithms
+## Embedded compression algorithms
 
 ### 1. SVD and PRD
+WIP
 
 ### 2. Lempel-ziv
 This algorithm compresses repetitive sequences of data very well. Since the codewords are 12 bits, any single encoded character will expand the data size rather than reduce it.
@@ -52,12 +53,14 @@ There exists Block, Frame and Streaming formats.
 * The raw LZ4 block compression format is detailed within lz4_Block_format.
 **Arbitrarily long files or data streams are compressed using multiple blocks, for streaming requirements.** These blocks are organized into a frame, defined into lz4_Frame_format. Interoperable versions of LZ4 must also respect the frame format.
 
-### 3. Brotli
+### 3. Brotli 
+WIP
 
-### 4. memcpy
-
-### 5. zstd
+### 4. zstd
 Link: https://github.com/facebook/zstd#the-case-for-small-data-compression
+
+### 5. [miniz](https://github.com/richgel999/miniz)
+What is it? Single C source file zlib-replacement library, originally from code.google.com/p/miniz
 
 
 ## Benchmarks
@@ -83,11 +86,10 @@ The benchmark uses lzbench, compiled with GCC v8.2.0 on Linux 64-bits (Ubuntu 4.
 | Brotli                        |                        |                          |                            | Shiva       |
 | memcpy                        |                        |                          |                            | Shiva       |
 | zstd                          |                        |                          |                            | Shiva       |
-| wavelet-based-ecg-compression |                        |                          |                            | Shiva       |
 
 Measure python execution times using, https://stackoverflow.com/questions/1557571/how-do-i-get-time-of-a-python-programs-execution and in C
 
-## Frameworks
+## Other Frameworks
 - TFlite
 - TinyML https://neuton.ai/frmwrk
 - https://github.com/facebook/zstd
