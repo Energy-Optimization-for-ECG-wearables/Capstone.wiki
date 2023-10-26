@@ -79,13 +79,13 @@ The benchmark uses lzbench, compiled with GCC v8.2.0 on Linux 64-bits (Ubuntu 4.
 |**LZ4 HC -9 (v1.9.0)**   |**2.721**|    41 MB/s  | **4900 MB/s** |
 | [zlib] deflate 1.2.11 -6|  3.099  |    36 MB/s  |    445 MB/s   |
 
-| Compressor                    | Compression ratio (CR) | Compression speed (Mb/s) | Decompression speed (Mb/s) | Assigned to |
-| ----------------------------- | ---------------------- | ------------------------ | -------------------------- | ----------- |
-| SVD and PRD                   |                        |                          |                            | Faruq       |
-| Lempel-ziv                    |                        |                          |                            | Shiva       |
-| Brotli                        |                        |                          |                            | Shiva       |
-| memcpy                        |                        |                          |                            | Shiva       |
-| zstd                          |                        |                          |                            | Shiva       |
+| No. | Compressor                                   | Compression ratio (CR) | Compression speed (Mb/s) | Total Time taken for compression | Storage disk | Assigned to      |
+| --- | -------------------------------------------- | ---------------------- | ------------------------ | -------------------------------- | ------------ | ---------------- |
+| 1   | SVD and PRD                                  |                        |                          |                                  |              | @thekhanventures |
+| 2   | Lempel-ziv                                   |                        |                          |                                  |              | @shankar-shiv    |
+| 3   | Brotli                                       |                        |                          |                                  |              | @shankar-shiv    |
+| 4   | zstd                                         |                        |                          |                                  |              | @shankar-shiv    |
+| 5   | [miniz](https://github.com/richgel999/miniz) |                        |                          |                                  |              | @shankar-shiv    |
 
 Measure python execution times using, https://stackoverflow.com/questions/1557571/how-do-i-get-time-of-a-python-programs-execution and in C
 
