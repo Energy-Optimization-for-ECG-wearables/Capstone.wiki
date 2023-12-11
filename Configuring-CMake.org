@@ -1,4 +1,5 @@
 * Emacs configuration
+touch com
 
 * VS Code configuration
 
