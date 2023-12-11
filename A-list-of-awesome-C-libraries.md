@@ -1,9 +1,11 @@
-# A list of awesome C libraries 
 
-## C Utility libraries
+### State machines
+* https://github.com/boost-ext/sml
+
+### C Utility libraries
 * https://github.com/MaJerle/lwutil
 
-## Awesome C libraries and tools
+### Awesome C libraries and tools links
 * https://github.com/oz123/awesome-c
 * https://github.com/uhub/awesome-c
 * https://github.com/nothings/single_file_libs
