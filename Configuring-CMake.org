@@ -1,2 +1,6 @@
+* Emacs configuration
+
+* VS Code configuration
+
 * References:
 - https://sternumiot.com/iot-blog/cmake-tutorial-basic-concepts-and-building-your-first-project/
