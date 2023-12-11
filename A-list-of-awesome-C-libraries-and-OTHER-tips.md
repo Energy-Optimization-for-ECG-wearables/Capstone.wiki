@@ -1,6 +1,8 @@
 
-### State machines
-* https://github.com/boost-ext/sml
+### Important libraries for projects
+* https://github.com/boost-ext/sml - State machines with **zero runtime cost**
+* Embedded template library like stl - 
+* https://rmbconsulting.us/publications/a-c-test-the-0x10-best-questions-for-would-be-embedded-programmers/
 
 ### C Utility libraries
 * https://github.com/MaJerle/lwutil
